@@ -1,0 +1,639 @@
+{
+  "theme_api": 1,
+  "id": "io.github.marcentella.cybersigil",
+  "name": "Cybersigil",
+  "version": "1.0.0",
+  "description": "Thorned cybersigil linework in bone ink on a black page, with glowing lilac lilies, blackletter names and faint mirrored handwriting. Two sound sets: a cathedral choir or a broken one. Dark only.",
+  "authors": [
+    "Marcentella"
+  ],
+  "license": "CC-BY-4.0 AND OFL-1.1",
+  "source": "https://github.com/Marcentella/yapfast-cybersigil",
+  "icon": "icon.png",
+  "preview": [
+    "previews/chat.webp"
+  ],
+  "variants": {
+    "dark": {
+      "base": "yap"
+    }
+  },
+  "colours": {
+    "rail": "#070709",
+    "sidebar": "#0a0a0c",
+    "panel": "#0a0a0c",
+    "account": "#0e0e12",
+    "chat": "#0a0a0c",
+    "members": "#0a0a0c",
+    "stage": "#0a0a0c",
+    "raised": "#15151b",
+    "field": "#121217",
+    "sunken": "#070709",
+    "hover": "#c4baff14",
+    "active": "#c4baff24",
+    "row-hover": "#c4baff0d",
+    "line": "#26242f",
+    "edge": "#1b1a24",
+    "outline": "#2b2740",
+    "outline-chat": "#2b2740",
+    "outline-field": "#4a4270",
+    "text": "#f3efe6",
+    "secondary": "#d6d1c6",
+    "muted": "#aaa6b4",
+    "faint": "#8d899a",
+    "accent": "#c4baff",
+    "accent-hover": "#d6cfff",
+    "on-accent": "#0a0a0c",
+    "accent-soft": "#c4baff24",
+    "accent-text": "#c4baff",
+    "live": "#a9e5bb",
+    "loud": "#ff6b8b",
+    "link": "#c4baff",
+    "button-default": "#1b1a24",
+    "button-default-hover": "#2b2740",
+    "overlay": "#c4baff",
+    "shimmer": "#ffffff33",
+    "reply-spine": "#4a4270",
+    "tooltip": "#15151b",
+    "on-tooltip": "#f3efe6",
+    "avatar": "#221f33",
+    "selection": "#c4baff4d",
+    "focus-ring": "#c4baff",
+    "scrollbar": "#c4baff66",
+    "scrollbar-track": "#c4baff0d",
+    "scrim": "#050506cc",
+    "menu": "#111116",
+    "menu-line": "#4a4270",
+    "composer": "#101014",
+    "placeholder": "#8d899a",
+    "mentioned": "#c4baff1f",
+    "mentioned-hover": "#c4baff2b",
+    "composer-focus": "#c4baff",
+    "row-selected": "#1a1824",
+    "row-selected-text": "#f3efe6",
+    "pill": "#c4baff",
+    "toggle-off": "#2b2740",
+    "knob-off": "#aaa6b4",
+    "code": "#111116",
+    "embed": "#111116",
+    "app-badge": "#4a4270",
+    "actions": "#15151b",
+    "actions-hover": "#2b2740",
+    "card-button": "#0a0a0ce6",
+    "card-button-hover": "#2b2740",
+    "card-button-icon": "#f3efe6",
+    "mention-chip": "#c4baff"
+  },
+  "shape": {
+    "outline_width": 1,
+    "button": {
+      "radius": 3
+    },
+    "field": {
+      "radius": 3,
+      "border": 1,
+      "border_colour": "#4a4270"
+    },
+    "composer": {
+      "radius": 3,
+      "border": 1,
+      "border_colour": "#4a4270"
+    },
+    "card": {
+      "radius": 4,
+      "border": 1,
+      "border_colour": "#4a4270"
+    },
+    "menu": {
+      "radius": 3,
+      "border": 1,
+      "border_colour": "#4a4270"
+    },
+    "dialog": {
+      "radius": 4,
+      "border": 1,
+      "border_colour": "#4a4270"
+    },
+    "tooltip": {
+      "radius": 2,
+      "border": 1,
+      "border_colour": "#4a4270"
+    },
+    "chip": {
+      "radius": 3
+    },
+    "code": {
+      "radius": 2,
+      "border": 1,
+      "border_colour": "#2b2740"
+    },
+    "embed": {
+      "radius": 2,
+      "border": 1,
+      "border_colour": "#2b2740"
+    },
+    "actions": {
+      "radius": 3,
+      "border": 1,
+      "border_colour": "#4a4270"
+    },
+    "picker": {
+      "radius": 3,
+      "border": 1,
+      "border_colour": "#4a4270"
+    },
+    "popout": {
+      "radius": 3,
+      "border": 1,
+      "border_colour": "#4a4270"
+    },
+    "toast": {
+      "radius": 3,
+      "border": 1,
+      "border_colour": "#4a4270"
+    },
+    "row": {
+      "radius": 2,
+      "inset": [
+        6,
+        1
+      ]
+    },
+    "label": {
+      "case": "as written"
+    },
+    "radii": {
+      "small": 2,
+      "medium": 3,
+      "large": 4
+    },
+    "scrollbar": {
+      "radius": 2,
+      "width": 3,
+      "hover_width": 7
+    },
+    "card_section": {
+      "radius": 3,
+      "bar": "#c4baff12"
+    },
+    "card-button": {
+      "radius": 3,
+      "border": 1,
+      "border_colour": "#4a4270"
+    },
+    "call": {
+      "radius": 3,
+      "border": 1,
+      "border_colour": "#4a4270"
+    },
+    "stream": {
+      "radius": 3,
+      "border": 1,
+      "border_colour": "#4a4270"
+    }
+  },
+  "type": {
+    "headings": {
+      "font": "fonts/GrenzeGotisch.ttf",
+      "size": 20,
+      "weight": 500,
+      "header_size": 24,
+      "title_size": 30,
+      "letter_spacing": 0.3
+    },
+    "names": {
+      "font": "fonts/GrenzeGotisch.ttf",
+      "size": 19,
+      "weight": 550,
+      "letter_spacing": 0.2
+    },
+    "labels": {
+      "font": "fonts/GrenzeGotisch.ttf",
+      "size": 16,
+      "weight": 500,
+      "letter_spacing": 0.6
+    }
+  },
+  "spacing": {
+    "message_group_gap": 18,
+    "sidebar_width": 256,
+    "members_width": 240
+  },
+  "motion": {
+    "quick": 140,
+    "popup": 160,
+    "curve": "ease-out",
+    "hover": "glow",
+    "press": "sink",
+    "open": "fade",
+    "close": "reverse"
+  },
+  "layout": {
+    "rail_tiles": {
+      "shape": "square",
+      "width": 48,
+      "height": 48,
+      "radius": 6,
+      "gap": 8,
+      "pad": 4,
+      "hover": "lift",
+      "hover_amount": 2,
+      "hover_ms": 120,
+      "pill": true,
+      "between": {
+        "image": "art/between.webp",
+        "size": [
+          14,
+          15
+        ]
+      },
+      "between_height": 16,
+      "divider": {
+        "size": [
+          30,
+          1
+        ],
+        "colour": "#4a4270"
+      },
+      "badge": {
+        "ground": "#ff6b8b",
+        "ink": "#0a0a0c"
+      }
+    },
+    "channel_rows": {
+      "height": 34,
+      "gap": 1,
+      "inset": 8,
+      "icon": {
+        "size": 17,
+        "gap": 8,
+        "colour": "#8d899a",
+        "hover": "#aaa6b4",
+        "selected": "#c4baff"
+      },
+      "selected": {
+        "frame": {
+          "image": "art/row.webp",
+          "slice": [
+            0,
+            20,
+            0,
+            126
+          ],
+          "density": 2
+        }
+      },
+      "ink": {
+        "read": "#aaa6b4",
+        "unread": "#f3efe6",
+        "selected": "#f3efe6",
+        "hover": "#d6d1c6"
+      },
+      "meta": {
+        "unread": "badge",
+        "badge": {
+          "ground": "#ff6b8b",
+          "ink": "#0a0a0c"
+        }
+      },
+      "headers": {
+        "font": "labels",
+        "size": 16,
+        "case": "lower",
+        "colour": "#aaa6b4"
+      }
+    },
+    "member_rows": {
+      "headers": {
+        "font": "labels",
+        "size": 16,
+        "case": "lower",
+        "colour": "#aaa6b4"
+      }
+    }
+  },
+  "art": {
+    "surfaces": {
+      "chat": [
+        {
+          "image": "art/glow.webp",
+          "size": [
+            800,
+            646
+          ],
+          "position": "bottom right",
+          "opacity": 0.8,
+          "frames": {
+            "count": 12,
+            "columns": 4,
+            "period": 7200
+          }
+        },
+        {
+          "image": "art/lilies.webp",
+          "size": [
+            800,
+            646
+          ],
+          "position": "bottom right",
+          "opacity": 0.3
+        },
+        {
+          "image": "art/hang.webp",
+          "size": [
+            1120,
+            640
+          ],
+          "position": "top left",
+          "opacity": 0.26
+        }
+      ],
+      "sidebar": {
+        "image": "art/side.webp",
+        "size": [
+          256,
+          199
+        ],
+        "position": "bottom",
+        "opacity": 0.8,
+        "reserve": {
+          "bottom": 130
+        }
+      },
+      "header": {
+        "image": "art/header.webp",
+        "fit": "tile",
+        "scale": 1,
+        "position": "top left",
+        "opacity": 0.42
+      },
+      "members": {
+        "image": "art/mark.webp",
+        "size": [
+          150,
+          164
+        ],
+        "position": "bottom",
+        "opacity": 0.32
+      },
+      "card": [
+        {
+          "image": "art/lily.webp",
+          "size": [
+            190,
+            190
+          ],
+          "position": "bottom right",
+          "opacity": 0.22
+        }
+      ],
+      "dialog": [
+        {
+          "image": "art/lily.webp",
+          "size": [
+            190,
+            190
+          ],
+          "position": "bottom right",
+          "opacity": 0.22
+        }
+      ],
+      "settings": [
+        {
+          "image": "art/lily.webp",
+          "size": [
+            440,
+            440
+          ],
+          "position": "bottom right",
+          "opacity": 0.14
+        }
+      ]
+    },
+    "overlays": [
+      {
+        "kind": "vignette",
+        "opacity": 0.22,
+        "colour": "#000000"
+      }
+    ],
+    "text": {
+      "names": {
+        "glow": {
+          "colour": "#c4baff3d",
+          "size": 2
+        }
+      },
+      "headings": {
+        "glow": {
+          "colour": "#c4baff4d",
+          "size": 3
+        }
+      }
+    },
+    "particles": [
+      {
+        "preset": "sparkles",
+        "on": "message.sent",
+        "sprite": "art/spark.webp",
+        "count": 5,
+        "size": 13,
+        "life": 800
+      },
+      {
+        "preset": "sparkles",
+        "on": "reaction.added",
+        "sprite": "art/spark.webp",
+        "count": 4,
+        "size": 11,
+        "life": 700
+      }
+    ],
+    "events": {
+      "click": "none",
+      "hover": "none",
+      "select": "none",
+      "reaction": {
+        "effect": "stamp",
+        "colour": "#c4baff",
+        "duration": 260
+      },
+      "row": "none"
+    }
+  },
+  "content": {
+    "avatars": {
+      "shape": {
+        "rounded": 6
+      }
+    },
+    "names": {
+      "colours": "clamp"
+    }
+  },
+  "icons": {
+    "logo": "icons/logo.svg"
+  },
+  "sounds": {
+    "activity-start": "sounds/activity-start.wav",
+    "camera-off": "sounds/camera-off.wav",
+    "camera-on": "sounds/camera-on.wav",
+    "current-channel": "sounds/current-channel.wav",
+    "deafen": "sounds/deafen.wav",
+    "disconnect": "sounds/disconnect.wav",
+    "join": "sounds/join.wav",
+    "leave": "sounds/leave.wav",
+    "mention": "sounds/mention.wav",
+    "message": "sounds/message.wav",
+    "moved": "sounds/moved.wav",
+    "mute": "sounds/mute.wav",
+    "ptt-activate": "sounds/ptt-activate.wav",
+    "ptt-deactivate": "sounds/ptt-deactivate.wav",
+    "reaction-add": "sounds/reaction-add.wav",
+    "ring": "sounds/ring.wav",
+    "ringback": "sounds/ringback.wav",
+    "send": "sounds/send.wav",
+    "stream-start": "sounds/stream-start.wav",
+    "stream-stop": "sounds/stream-stop.wav",
+    "undeafen": "sounds/undeafen.wav",
+    "unmute": "sounds/unmute.wav",
+    "viewer-join": "sounds/viewer-join.wav",
+    "viewer-leave": "sounds/viewer-leave.wav"
+  },
+  "options": [
+    {
+      "id": "glow",
+      "label": "Breathing glow",
+      "kind": "toggle",
+      "default": true,
+      "description": "The slow light in the chat's lilies. Off keeps the light steady.",
+      "off": {
+        "art.surfaces.chat.0": {
+          "image": "art/glow-still.webp",
+          "size": [
+            800,
+            646
+          ],
+          "position": "bottom right",
+          "opacity": 0.8
+        }
+      }
+    },
+    {
+      "id": "lilies",
+      "label": "Lilies behind the chat",
+      "kind": "slider",
+      "min": 0.1,
+      "max": 0.7,
+      "step": 0.05,
+      "default": 0.3,
+      "paths": [
+        "art.surfaces.chat.1.opacity"
+      ]
+    },
+    {
+      "id": "sounds",
+      "label": "Sounds",
+      "kind": "choice",
+      "default": "cathedral",
+      "description": "Broken choir is short and distorted. Cathedral is a choir, organ and iron bell in a stone hall.",
+      "choices": [
+        {
+          "value": "cathedral",
+          "label": "Cathedral",
+          "set": {
+            "sounds.activity-start": "sounds/cathedral/activity-start.wav",
+            "sounds.camera-off": "sounds/cathedral/camera-off.wav",
+            "sounds.camera-on": "sounds/cathedral/camera-on.wav",
+            "sounds.current-channel": "sounds/cathedral/current-channel.wav",
+            "sounds.deafen": "sounds/cathedral/deafen.wav",
+            "sounds.disconnect": "sounds/cathedral/disconnect.wav",
+            "sounds.join": "sounds/cathedral/join.wav",
+            "sounds.leave": "sounds/cathedral/leave.wav",
+            "sounds.mention": "sounds/cathedral/mention.wav",
+            "sounds.menu-close": "sounds/cathedral/menu-close.wav",
+            "sounds.menu-open": "sounds/cathedral/menu-open.wav",
+            "sounds.message": "sounds/cathedral/message.wav",
+            "sounds.moved": "sounds/cathedral/moved.wav",
+            "sounds.mute": "sounds/cathedral/mute.wav",
+            "sounds.popup-close": "sounds/cathedral/popup-close.wav",
+            "sounds.popup-open": "sounds/cathedral/popup-open.wav",
+            "sounds.ptt-activate": "sounds/cathedral/ptt-activate.wav",
+            "sounds.ptt-deactivate": "sounds/cathedral/ptt-deactivate.wav",
+            "sounds.reaction-add": "sounds/cathedral/reaction-add.wav",
+            "sounds.ring": "sounds/cathedral/ring.wav",
+            "sounds.ringback": "sounds/cathedral/ringback.wav",
+            "sounds.send": "sounds/cathedral/send.wav",
+            "sounds.stream-start": "sounds/cathedral/stream-start.wav",
+            "sounds.stream-stop": "sounds/cathedral/stream-stop.wav",
+            "sounds.theme-applied": "sounds/cathedral/theme-applied.wav",
+            "sounds.toggle-off": "sounds/cathedral/toggle-off.wav",
+            "sounds.toggle-on": "sounds/cathedral/toggle-on.wav",
+            "sounds.undeafen": "sounds/cathedral/undeafen.wav",
+            "sounds.unmute": "sounds/cathedral/unmute.wav",
+            "sounds.viewer-join": "sounds/cathedral/viewer-join.wav",
+            "sounds.viewer-leave": "sounds/cathedral/viewer-leave.wav",
+            "sounds.hover": [
+              "sounds/cathedral/hover-1.wav",
+              "sounds/cathedral/hover-2.wav",
+              "sounds/cathedral/hover-3.wav",
+              "sounds/cathedral/hover-4.wav"
+            ],
+            "sounds.press": [
+              "sounds/cathedral/press-1.wav",
+              "sounds/cathedral/press-2.wav",
+              "sounds/cathedral/press-3.wav"
+            ]
+          }
+        },
+        {
+          "value": "choir",
+          "label": "Broken choir"
+        },
+        {
+          "value": "own",
+          "label": "Yapfast's own",
+          "set": {
+            "sounds.activity-start": null,
+            "sounds.camera-off": null,
+            "sounds.camera-on": null,
+            "sounds.current-channel": null,
+            "sounds.deafen": null,
+            "sounds.disconnect": null,
+            "sounds.join": null,
+            "sounds.leave": null,
+            "sounds.mention": null,
+            "sounds.message": null,
+            "sounds.moved": null,
+            "sounds.mute": null,
+            "sounds.ptt-activate": null,
+            "sounds.ptt-deactivate": null,
+            "sounds.reaction-add": null,
+            "sounds.ring": null,
+            "sounds.ringback": null,
+            "sounds.send": null,
+            "sounds.stream-start": null,
+            "sounds.stream-stop": null,
+            "sounds.undeafen": null,
+            "sounds.unmute": null,
+            "sounds.viewer-join": null,
+            "sounds.viewer-leave": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hang",
+      "label": "Needles and writing",
+      "kind": "slider",
+      "min": 0,
+      "max": 0.6,
+      "step": 0.02,
+      "default": 0.26,
+      "description": "What hangs from the top of the chat. 0 hides it.",
+      "paths": [
+        "art.surfaces.chat.2.opacity"
+      ]
+    }
+  ]
+}
