@@ -2,7 +2,7 @@
   "theme_api": 1,
   "id": "io.github.marcentella.cybersigil",
   "name": "Cybersigil",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Thorned cybersigil linework in bone ink on a black page, with glowing lilac lilies, blackletter names and faint mirrored handwriting. Two sound sets: a cathedral choir or a broken one. Dark only.",
   "authors": [
     "Marcentella"
@@ -81,8 +81,7 @@
     "actions-hover": "#2b2740",
     "card-button": "#0a0a0ce6",
     "card-button-hover": "#2b2740",
-    "card-button-icon": "#f3efe6",
-    "mention-chip": "#c4baff"
+    "card-button-icon": "#f3efe6"
   },
   "shape": {
     "outline_width": 1,
